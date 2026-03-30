@@ -1,0 +1,5 @@
+{
+  "name": "生命游戏 AI 实验室",
+  "description": "一个基于 React 和 Gemini AI 的交互式康威生命游戏应用，支持实时仿真、模式识别及 AI 智能分析。",
+  "requestFramePermissions": []
+}
